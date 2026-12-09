@@ -2,7 +2,7 @@
 	"geode": "v6.1.0",
 	"gd": {
 		"win": "2.2091",
-		"android": "2.2091",
+		"android": "2.2091"
 		
 	},
 	"id": "pinton.editor_extender_port",
