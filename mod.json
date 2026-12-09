@@ -11,7 +11,7 @@
 	"developer": "Pintonbeans",
 	"description": "Editor Extending and Limiting Now Ported to 2.2091",
 	"dependencies": {
-		"alphalaneous.good_grid": ">=v2.0.0"
+		"alphalaneous.good_grid": ">=2.0.0"
 	},
 	"settings": {
 		"free-scroll": {
