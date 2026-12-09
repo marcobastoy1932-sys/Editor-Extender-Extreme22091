@@ -1,10 +1,9 @@
 {
-	"geode": "6.1.0",
+	"geode": "v6.1.0",
 	"gd": {
 		"win": "2.2091",
 		"android": "2.2091",
-		"mac": "2.2091",
-		"ios": "2.2091"
+		
 	},
 	"id": "pinton.editor_extender_port",
 	"name": "Editor Extender Extreme Port",
@@ -12,7 +11,7 @@
 	"developer": "Pintonbeans",
 	"description": "Editor Extending and Limiting Now Ported to 2.2091",
 	"dependencies": {
-		"alphalaneous.good_grid": ">=2.0.0"
+		"alphalaneous.good_grid": ">=v2.0.0"
 	},
 	"settings": {
 		"free-scroll": {
@@ -40,9 +39,9 @@
 			"description": "Sets the editor height to be infinite (overrides custom height)."
 		},
 		"custom-values": {
-            "type": "title",
-            "name": "Custom Values"
-        },
+			"type": "title",
+			"name": "Custom Values"
+		},
 		"min-x": {
 			"type": "float",
 			"default": -3000,
@@ -50,9 +49,9 @@
 			"description": "Sets the minimum x to a specific value.",
 			"max": 0,
 			"control": {
-                "slider": false,
+				"slider": false,
 				"arrows": false
-            }
+			}
 		},
 		"min-y": {
 			"type": "float",
@@ -61,9 +60,9 @@
 			"description": "Sets the minimum y to a specific value.",
 			"max": 90,
 			"control": {
-                "slider": false,
+				"slider": false,
 				"arrows": false
-            }
+			}
 		},
 		"max-width": {
 			"type": "float",
@@ -72,9 +71,9 @@
 			"description": "Sets the editor width to a specific value.",
 			"min": 0,
 			"control": {
-                "slider": false,
+				"slider": false,
 				"arrows": false
-            },
+			},
 			"enable-if": "!infinite-width"
 		},
 		"max-height": {
@@ -84,18 +83,20 @@
 			"description": "Sets the editor height to a specific value.",
 			"min": 0,
 			"control": {
-                "slider": false,
+				"slider": false,
 				"arrows": false
-            },
+			},
 			"enable-if": "!infinite-height"
 		}
 	},
 	"links": {
-		"homepage": "https://linktr.ee/Alphalaneous",
-		"source": "https://github.com/Alphalaneous/Editor-Extender-Extreme",
-		"community": "https://discord.gg/Txn2CA5dHF"
-    },
+		"homepage": "https://linktr.ee",
+		"source": "https://github.com",
+		"community": "https://discord.gg"
+	},
 	"tags": [
-		"editor", "customization", "enhancement"
+		"editor",
+		"customization",
+		"enhancement"
 	]
 }
