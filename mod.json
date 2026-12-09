@@ -1,16 +1,16 @@
 {
-	"geode": "5.0.0-beta.1",
+	"geode": "6.1.0",
 	"gd": {
-		"win": "2.2081",
-		"android": "2.2081",
-		"mac": "2.2081",
-		"ios": "2.2081"
+		"win": "2.2091",
+		"android": "2.2091",
+		"mac": "2.2091",
+		"ios": "2.2091"
 	},
-	"id": "alphalaneous.editor_extender_extreme",
-	"name": "Editor Extender Extreme",
-	"version": "v1.0.5",
-	"developer": "Alphalaneous",
-	"description": "Editor Extending and Limiting",
+	"id": "pinton.editor_extender_port",
+	"name": "Editor Extender Extreme Port",
+	"version": "v1.0.6",
+	"developer": "Pinton",
+	"description": "Editor Extending and Limiting Now Ported to 2.2091",
 	"dependencies": {
 		"alphalaneous.good_grid": ">=1.1.0"
 	},
